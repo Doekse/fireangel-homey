@@ -16,5 +16,8 @@
   },
   "1.0.1": {
     "en": "Fixed Z-Wave notification parsing"
+  },
+  "1.1.0": {
+    "en": "Moved app to TypeScript and added support for the CO alarm (Z-Wave)"
   }
 }
