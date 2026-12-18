@@ -48,7 +48,7 @@
         "ko": "기기",
         "ar": "الجهاز"
       },
-      "filter": "driver_id=zb-module|zw-module-heat|zw-module-smoke"
+      "filter": "driver_id=zb-module|zw-module-heat|zw-module-smoke|zw-module-co"
     }
   ]
 }
