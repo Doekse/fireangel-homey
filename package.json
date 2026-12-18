@@ -1,17 +1,26 @@
 {
   "name": "uk.co.fireangel",
-  "version": "1.0.0",
-  "main": "app.js",
+  "version": "1.1.0",
+  "main": "app.ts",
   "scripts": {
-    "lint": "eslint --ext .js,.ts --ignore-path .gitignore ."
+    "build": "tsc",
+    "lint": "eslint .",
+    "test": "tsc && node --test .homeybuild/test/*.test.js"
   },
   "devDependencies": {
+    "@tsconfig/node16": "^16.1.10",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.3.12",
-    "eslint": "^7.32.0",
-    "eslint-config-athom": "^3.1.5"
+    "@types/node": "^22.20.8",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^9.39.5",
+    "eslint-config-athom": "^3.1.5",
+    "eslint-import-resolver-typescript": "^3.10.1",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "homey-zigbeedriver": "^2.2.17",
-    "homey-zwavedriver": "^2.2.3"
+    "homey-zwavedriver": "^2.2.3",
+    "zigbee-clusters": "^3.9.2"
   }
 }
